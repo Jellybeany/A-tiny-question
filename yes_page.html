@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knew you would say yes!</title>
+    <link rel="stylesheet" href="./yes_style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="yesHeader" class="header_text">Knew you would say yes!</h1>
+        <p id="yesSub" class="sub_text">Now we celebrate 🥰</p>
+        <div class="gif_container">
+            <img src="img3.gif" alt="Happy bear gif">
+        </div>
+        <p class="sub_text">Text me: <strong>"I said YES!"</strong> 💌</p>
+    </div>
+
+    <script>
+      // Pull the name from the first page (if entered)
+      const name = (localStorage.getItem('valentineName') || '').trim();
+      const header = document.getElementById('yesHeader');
+      const sub = document.getElementById('yesSub');
+      if (name) {
+        header.textContent = `YAY ${name}!!! 💖`;
+        sub.textContent = "Now pick a date... I’m excited 🥰";
+        document.title = `YAY ${name}! 💖`;
+      }
+    </script>
+</body>
+</html>
